@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+    color: white !important;
+
+}
+.card{
+    background-color:  hwb(194 4% 65%);
+    color: white;
+}
+
+.form-group{
+    margin: 10px 0px;
+}
+.form-control{
+    margin: 10px 0px ;
+}
+h5{
+    color: white;
+}
+a {
+    color: hwb(194 37% 8%) !important;
+}
